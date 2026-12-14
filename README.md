@@ -1,4 +1,5 @@
-Types of Runtime Errors / Exceptions in Python
+**EXCEPTIONAL HANDLING **
+ **Types of Runtime Errors / Exceptions in Python**
 1. ZeroDivisionError
 2. TypeError
 3. NameError
@@ -8,4 +9,4 @@ Types of Runtime Errors / Exceptions in Python
 7. OverflowError
 8. Underflow (floating-point condition)
 9. RecursionError
-    
+10.Inputerror 
